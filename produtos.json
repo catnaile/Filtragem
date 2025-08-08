@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "nome":"Stardew Valley",
+        "descricao":"Você herdou a antiga fazenda do seu avô, em Stardew Valley. Com ferramentas de segunda-mão e algumas moedas, você parte para dar início a sua nova vida. Será que você vai aprender a viver da terra, a transformar esse matagal em um próspero lar?",
+        "preco": 24.99,
+        "imagem": "img1.jpg"
+    },
+    {
+        "id": 2,
+        "nome":"Cult of the Lamb",
+        "descricao":"Crie seu próprio culto em uma terra de falsos profetas, aventurando-se por regiões misteriosas e diversas para criar uma comunidade fiel de Seguidores da floresta e para propagar sua Palavra e se tornar o único culto verdadeiro.",
+        "preco": 64.95,
+        "imagem": "img2.jpg"
+    },
+    {
+        "id": 3,
+        "nome":"Spiritfarer®: Edição Farewell",
+        "descricao":"Spiritfarer® é um acolhedor jogo de gestão sobre a morte. És a timoneira do ferry dos mortos e terás de cuidar dos teus espíritos amigos, melhorar o teu ferry para explorar o mundo e guiar os espíritos até os libertares no pós-vida. Inclui o jogo base e três grandes atualizações de conteúdos.",
+        "preco": 88.99,
+        "imagem": "img3.jpg"
+    },
+    {
+        "id": 4,
+        "nome":"Undertale",
+        "descricao":"UNDERTALE! The RPG game where you don't have to destroy anyone.",
+        "preco": 19.99,
+        "imagem": "img4.jpg"
+    },
+    {
+        "id": 5,
+        "nome":"Slime Rancher",
+        "descricao":"Slime Rancher conta a história de Beatrix LeBeau, uma jovem e corajosa rancheira que parte para uma vida a mil anos-luz de distância da Terra, na 'Borda Muito Distante', onde tenta ganhar a vida criando slimes.",
+        "preco": 59.99,
+        "imagem": "img5.jpg"
+    },
+    {
+        "id": 6,
+        "nome":"Papers, Please",
+        "descricao":"Congratulações. A loteria de outubro foi concluída. Seu nome foi selecionado. Compareça ao Ministério da Admissão no Posto da Fronteira de Grestin para relocação imediata.Um apartamento será providenciado para você e sua famíl",
+        "preco": 32.99,
+        "imagem": "img6.jpg"
+    }
+]
